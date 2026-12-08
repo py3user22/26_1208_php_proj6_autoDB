@@ -1,0 +1,17 @@
+.div1 {    color: darkblue;
+            margin: 0;
+            border: 3px solid blue;
+            width: 33%;
+}
+
+.div2 {    color: darkmagenta;    
+            margin: 0;
+            border: 2px solid green;
+            width: 35%;
+}
+
+.par1 {    color: darkgreen;    }
+
+.par2 {    color: green;     }
+
+.par3 {    color: peru;     }
