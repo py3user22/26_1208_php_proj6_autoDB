@@ -12,9 +12,9 @@ if (isset($_POST['delete']) && isset($_POST['user_id'])) {
         exit;
     }
 
-    $sql = "DELETE FROM users WHERE user_id = :zip";
+    $sql = "DELETE FROM users WHERE id = :id";
     $stmt = $pdo->prepare($sql);
-    $stmt->execute([':zip' => $userId]);
+    $stmt->execute([':id' => $userId]);
 
     if ($stmt->rowCount() > 0) {
         $_SESSION['success'] = 'Record deleted';

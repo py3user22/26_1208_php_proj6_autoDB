@@ -18,7 +18,7 @@ if (isset($_SESSION['success'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css1208.css">
-    <title>Jesus Gomez - index1208 homepage</title>
+    <title>Jesus Gomez - index1209 homepage</title>
 </head>
 <body>
     <h2>Add a New User</h2>
@@ -40,7 +40,7 @@ if (isset($_SESSION['success'])) {
 
     <h2>Delete User</h2>
 
-    <form method="POST" action="delete1209.php">
+    <form method="POST" action="dDelete1209.php">
         <p>
             ID: <input type="number" name="user_id" required><br>
         </p>
