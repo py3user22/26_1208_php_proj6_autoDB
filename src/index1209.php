@@ -30,7 +30,7 @@ if (isset($_SESSION['success'])) {
             Password: <input type="password" name="password" required>
         </p>
         <input type="submit" name="add" value="Add New">
-        <a href="index1208.php">Cancel</a>
+        <a href="index1209.php">Cancel</a>
     </form>
 
     <br><br>
@@ -45,7 +45,7 @@ if (isset($_SESSION['success'])) {
             ID: <input type="number" name="user_id" required><br>
         </p>
         <input type="submit" name="delete" value="Delete">
-        <a href="index1208.php">Cancel</a>
+        <a href="index1209.php">Cancel</a>
     </form>
 </body>
 </html>

@@ -8,7 +8,7 @@ if (isset($_POST['delete']) && isset($_POST['user_id'])) {
 
     if (!$userId) {
         $_SESSION['error'] = 'Bad value for user_id';
-        header('Location: index1208.php');
+        header('Location: index1209.php');
         exit;
     }
 
@@ -22,21 +22,21 @@ if (isset($_POST['delete']) && isset($_POST['user_id'])) {
         $_SESSION['error'] = 'Record not found';
     }
 
-    header('Location: index1208.php');
+    header('Location: index1209.php');
     exit;
 }
 
 // 2. Make sure user_id is present on GET
 if (!isset($_GET['user_id'])) {
     $_SESSION['error'] = "Missing user_id";
-    header('Location: index1208.php');
+    header('Location: index1209.php');
     exit;
 }
 
 $userId = filter_input(INPUT_GET, 'user_id', FILTER_VALIDATE_INT);
 if (!$userId) {
     $_SESSION['error'] = 'Bad value for user_id';
-    header('Location: index1208.php');
+    header('Location: index1209.php');
     exit;
 }
 
@@ -46,7 +46,7 @@ $row = $stmt->fetch(PDO::FETCH_ASSOC);
 
 if ($row === false) {
     $_SESSION['error'] = 'Bad value for user_id';
-    header('Location: index1208.php');
+    header('Location: index1209.php');
     exit;
 }
 ?>
@@ -63,7 +63,7 @@ if ($row === false) {
     <form method="POST">
         <input type="hidden" name="user_id" value="<?= htmlentities((string)$row['user_id'], ENT_QUOTES, 'UTF-8') ?>">
         <input type="submit" value="Delete" name="delete">
-        <a href="index1208.php">Cancel</a>
+        <a href="index1209.php">Cancel</a>
     </form>
 </body>
 </html>
