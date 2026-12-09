@@ -39,13 +39,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         ]);
 
         $_SESSION['success'] = 'Record added';
-        header("Location: index1208.php");
+        header("Location: index1209.php");
         exit;
     }
 
     // Store errors in session and redirect back to show them cleanly
     $_SESSION['error'] = implode('<br>', $errors);
-    header("Location: add1208.php");
+    header("Location: aAdd1209.php");
     exit;
 }
 
