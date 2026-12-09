@@ -23,7 +23,7 @@ if (isset($_SESSION['success'])) {
 <body>
     <h2>Add a New User</h2>
 
-    <form method="POST" action="add1208.php">
+    <form method="POST" action="add1209.php">
         <p>
             Name: <input type="text" name="name" required><br><br>
             Email: <input type="email" name="email" required><br><br>
@@ -40,7 +40,7 @@ if (isset($_SESSION['success'])) {
 
     <h2>Delete User</h2>
 
-    <form method="POST" action="delete1208.php">
+    <form method="POST" action="delete1209.php">
         <p>
             ID: <input type="number" name="user_id" required><br>
         </p>
